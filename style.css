@@ -1,0 +1,91 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html
+{
+    font-size: 62.5%;
+}
+
+body
+{
+    background-image: url(images/bg.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    font-family: 'Poppins';
+}
+
+.clock-card
+{
+    min-height: 100dvh;
+    padding: 2rem 0rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card
+{
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    justify-content: center;
+    align-items: center;
+    width: 90%;
+    max-width: 750px;
+    height: fit-content;
+    padding: clamp(2.5rem, 5vw, 5rem);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 20px;
+    background-color: rgba(255, 255, 255, 0.08);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+    backdrop-filter: blur(200px);
+    -webkit-backdrop-filter: blur(200px);
+}
+
+.digital-clock h1
+{
+    font-size: clamp(3rem, 14vw, 12rem);
+    font-weight: 700;
+    color: aliceblue;
+    font-variant-numeric: tabular-nums;
+}
+
+.clock-select
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#timezone_input
+{
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    border-radius: 10px;
+    padding: 10px;
+    color: white;
+    font-size: 1.6rem;
+    outline: none;
+    width: 100%;
+    max-width: 280px;
+}
+
+.city
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#currentcity
+{
+    color: white;
+    text-align: center;
+    font-size: clamp(1.6rem, 2.5vw, 2.2rem);
+}
